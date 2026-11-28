@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "name": "untitled-character-sd-l",
+  "kind": "character_sd_l",
+  "mode": "parent-only",
+  "childManaged": false,
+  "keyType": "bundle-name",
+  "urlTemplate": "https://untitled-world.github.io/untitled-character-sd-l/{path}",
+  "deliveryBaseUrl": "https://untitled-world.github.io/untitled-character-sd-l/",
+  "status": "ready"
+}
